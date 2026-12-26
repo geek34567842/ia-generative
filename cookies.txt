@@ -1,0 +1,12 @@
+# Netscape HTTP Cookie File
+# Written by HTTrack Website Copier
+#HttpOnly_clothoff.net	FALSE	/	TRUE	0	web_affinity	61fe28802c69d61d
+clothoff.net	FALSE	/	FALSE	1827851856	anonymous_id	6c515e3d6d6c58ee932ed65afd5dd046
+clothoff.net	FALSE	/	FALSE	1827851856	ga_ab	1
+clothoff.net	FALSE	/	FALSE	1827851856	ga_abc	0
+clothoff.net	FALSE	/	FALSE	1827851856	segment_ab	1
+#HttpOnly_.minijkto.com	TRUE	/	FALSE	1827851930	__ddg1_	fVyXwWJd0Z5y4eD73ya7
+clothoff.net	FALSE	/	FALSE	0	NEXT_LOCALE	en
+.minijkto.com	TRUE	/	FALSE	1796318615	__ddg8_	us61BzvBB4TJwWEC
+.minijkto.com	TRUE	/	FALSE	1796318615	__ddg10_	1796317415
+.minijkto.com	TRUE	/	FALSE	1796318615	__ddg9_	82.67.1.108

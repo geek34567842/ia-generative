@@ -1,0 +1,91 @@
+HTTrack3.52-0 launched on Thu, 03 Dec 2026 17:37:35 at https://clothoff.net/ +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2%f#f -F "Mozilla/5.0 (compatible; HTTrack/3.x; +https://www.httrack.com/)" -%F "<!-- Mirrored from {url} by HTTrack Website Copier/3.x [XR&CO], {date} -->" -%l "fr, en, *" https://clothoff.net/ -O1 "C:\Mes Sites Web\vidéo ia" +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+17:43:28	Error: 	"Not Found" (404) at link https://clothoff.net/images/pwa/coff-launch-750x1294.png (from https://clothoff.net/)
+17:43:28	Error: 	"Not Found" (404) at link https://clothoff.net/images/pwa/coff-launch-1242x2148.png (from https://clothoff.net/)
+17:43:29	Error: 	"Not Found" (404) at link https://clothoff.net/static/chunks/089uh1f5no6t8.js (from https://clothoff.net/)
+17:50:16	Error: 	"Not Found" (404) at link https://clothoff.net/ai-generation-ai (from https://clothoff.net/)
+17:51:03	Warning: 	Permanent Redirect for https://clothoff.net/ROOT/node_modules/.bun/next@16.4.6+b6856fe86308d347/node_modules/next/dist/compiled/process/
+17:51:03	Warning: 	File has moved from https://clothoff.net/ROOT/node_modules/.bun/next@16.4.6+b6856fe86308d347/node_modules/next/dist/compiled/process/ to /ROOT/node_modules/.bun/next@16.4.6+b6856fe86308d347/node_modules/next/dist/compiled/process
+17:51:04	Error: 	"Not Found" (404) at link https://clothoff.net/static/chunks/3i8olwg6-cq89.js (from https://clothoff.net/_next/static/chunks/33_g43b_2dtk7.js)
+17:51:04	Error: 	"Not Found" (404) at link https://clothoff.net/static/chunks/1j1aq2fjuhqw9.js (from https://clothoff.net/_next/static/chunks/33_g43b_2dtk7.js)
+17:51:04	Warning: 	Permanent Redirect for https://clothoff.net/p/
+17:51:04	Warning: 	File has moved from https://clothoff.net/p/ to /p
+17:51:18	Error: 	"Not Found" (404) at link https://clothoff.net/es/ai-generation-ai (from https://clothoff.net/es)
+17:51:38	Error: 	"Not Found" (404) at link https://clothoff.net/ja/ai-generation-ai (from https://clothoff.net/ja)
+17:51:59	Error: 	"Not Found" (404) at link https://clothoff.net/pl/ai-generation-ai (from https://clothoff.net/pl)
+17:52:19	Error: 	"Not Found" (404) at link https://clothoff.net/pt/ai-generation-ai (from https://clothoff.net/pt)
+17:52:39	Error: 	"Not Found" (404) at link https://clothoff.net/it/ai-generation-ai (from https://clothoff.net/it)
+17:53:00	Error: 	"Not Found" (404) at link https://clothoff.net/tr/ai-generation-ai (from https://clothoff.net/tr)
+17:53:19	Error: 	"Not Found" (404) at link https://clothoff.net/zh/ai-generation-ai (from https://clothoff.net/zh)
+17:53:39	Error: 	"Not Found" (404) at link https://clothoff.net/ar/ai-generation-ai (from https://clothoff.net/ar)
+17:54:00	Error: 	"Not Found" (404) at link https://clothoff.net/de/ai-generation-ai (from https://clothoff.net/de)
+17:54:22	Error: 	"Not Found" (404) at link https://clothoff.net/fr/ai-generation-ai (from https://clothoff.net/fr)
+17:54:43	Error: 	"Not Found" (404) at link https://clothoff.net/nl/ai-generation-ai (from https://clothoff.net/nl)
+17:55:04	Error: 	"Not Found" (404) at link https://clothoff.net/vi/ai-generation-ai (from https://clothoff.net/vi)
+17:55:12	Warning: 	Warning: store text/html without scan: C:/Mes Sites Web/vidéo ia/clothoff.net/analytics.html
+17:55:12	Warning: 	Permanent Redirect for https://clothoff.net/_/service_worker/
+17:55:12	Warning: 	File has moved from https://clothoff.net/_/service_worker/ to /_/service_worker
+17:55:13	Warning: 	Warning: store text/html without scan: C:/Mes Sites Web/vidéo ia/clothoff.net/gtm.html
+17:57:11	Error: 	"Not Found" (404) at link https://clothoff.net/images/open-graph/coff.webp (from https://clothoff.net/feed)
+18:02:19	Error: 	"Not Found" (404) at link https://clothoff.net/auth/static/chunks/089uh1f5no6t8.js (from https://clothoff.net/auth/signin)
+18:02:19	Error: 	"Not Found" (404) at link https://clothoff.net/blog/static/chunks/089uh1f5no6t8.js (from https://clothoff.net/blog/post-nut-depression)
+18:02:19	Error: 	"Not Found" (404) at link https://clothoff.net/ROOT/node_modules/.bun/next@16.4.6+b6856fe86308d347/node_modules/next/dist/compiled/process (from https://clothoff.net/ROOT/node_modules/.bun/next@16.4.6+b6856fe86308d347/node_modules/next/dist/compiled/process/)
+18:02:19	Error: 	"Not Found" (404) at link https://clothoff.net/p (from https://clothoff.net/p/)
+18:02:20	Error: 	"Not Found" (404) at link https://clothoff.net/es/static/chunks/089uh1f5no6t8.js (from https://clothoff.net/es/android)
+18:02:20	Error: 	"Not Found" (404) at link https://clothoff.net/ja/static/chunks/089uh1f5no6t8.js (from https://clothoff.net/ja/gen)
+18:02:20	Error: 	"Not Found" (404) at link https://clothoff.net/pl/static/chunks/089uh1f5no6t8.js (from https://clothoff.net/pl/gen)
+18:02:20	Error: 	"Not Found" (404) at link https://clothoff.net/pt/static/chunks/089uh1f5no6t8.js (from https://clothoff.net/pt/gen)
+18:02:20	Error: 	"Not Found" (404) at link https://clothoff.net/it/static/chunks/089uh1f5no6t8.js (from https://clothoff.net/it/gen)
+18:02:20	Error: 	"Not Found" (404) at link https://clothoff.net/tr/static/chunks/089uh1f5no6t8.js (from https://clothoff.net/tr/gen)
+18:02:20	Error: 	"Not Found" (404) at link https://clothoff.net/zh/static/chunks/089uh1f5no6t8.js (from https://clothoff.net/zh/gen)
+18:02:20	Error: 	"Not Found" (404) at link https://clothoff.net/ar/static/chunks/089uh1f5no6t8.js (from https://clothoff.net/ar/gen)
+18:02:20	Error: 	"Not Found" (404) at link https://clothoff.net/de/static/chunks/089uh1f5no6t8.js (from https://clothoff.net/de/gen)
+18:02:20	Error: 	"Not Found" (404) at link https://clothoff.net/fr/static/chunks/089uh1f5no6t8.js (from https://clothoff.net/fr/gen)
+18:02:20	Error: 	"Not Found" (404) at link https://clothoff.net/nl/static/chunks/089uh1f5no6t8.js (from https://clothoff.net/nl/gen)
+18:02:20	Error: 	"Not Found" (404) at link https://clothoff.net/vi/static/chunks/089uh1f5no6t8.js (from https://clothoff.net/vi/gen)
+18:02:21	Error: 	"Not Found" (404) at link https://clothoff.net/_/service_worker (from https://clothoff.net/_/service_worker/)
+18:02:30	Error: 	"Not Found" (404) at link https://clothoff.net/blog/tag/static/chunks/089uh1f5no6t8.js (from https://clothoff.net/blog/tag/culture-media)
+18:03:35	Error: 	"Not Found" (404) at link https://clothoff.net/es/auth/static/chunks/089uh1f5no6t8.js (from https://clothoff.net/es/auth/signin)
+18:03:35	Error: 	"Not Found" (404) at link https://clothoff.net/ja/auth/static/chunks/089uh1f5no6t8.js (from https://clothoff.net/ja/auth/signin)
+18:03:35	Error: 	"Not Found" (404) at link https://clothoff.net/pl/auth/static/chunks/089uh1f5no6t8.js (from https://clothoff.net/pl/auth/signin)
+18:03:36	Error: 	"Not Found" (404) at link https://clothoff.net/pt/auth/static/chunks/089uh1f5no6t8.js (from https://clothoff.net/pt/auth/signin)
+18:03:36	Error: 	"Not Found" (404) at link https://clothoff.net/it/auth/static/chunks/089uh1f5no6t8.js (from https://clothoff.net/it/auth/signin)
+18:03:36	Error: 	"Not Found" (404) at link https://clothoff.net/tr/auth/static/chunks/089uh1f5no6t8.js (from https://clothoff.net/tr/auth/signin)
+18:03:36	Error: 	"Not Found" (404) at link https://clothoff.net/zh/auth/static/chunks/089uh1f5no6t8.js (from https://clothoff.net/zh/auth/signin)
+18:03:36	Error: 	"Not Found" (404) at link https://clothoff.net/ar/auth/static/chunks/089uh1f5no6t8.js (from https://clothoff.net/ar/auth/signin)
+18:03:36	Error: 	"Not Found" (404) at link https://clothoff.net/de/auth/static/chunks/089uh1f5no6t8.js (from https://clothoff.net/de/auth/signin)
+18:03:36	Error: 	"Not Found" (404) at link https://clothoff.net/fr/auth/static/chunks/089uh1f5no6t8.js (from https://clothoff.net/fr/auth/signin)
+18:03:36	Error: 	"Not Found" (404) at link https://clothoff.net/nl/auth/static/chunks/089uh1f5no6t8.js (from https://clothoff.net/nl/auth/signin)
+18:03:36	Error: 	"Not Found" (404) at link https://clothoff.net/vi/auth/static/chunks/089uh1f5no6t8.js (from https://clothoff.net/vi/auth/signin)
+18:03:36	Error: 	"Unauthorized" (401) at link https://eu2.contabostorage.com/cb821e0189ae471986c43eaaed7cfb04:test3/cdf121e7-2ffa-4144-bcfe-bea6142bae0f.png (from https://clothoff.net/blog/ai-clothes-remover-free)
+18:03:36	Error: 	"Unauthorized" (401) at link https://eu2.contabostorage.com/cb821e0189ae471986c43eaaed7cfb04:test3/d4d55e17-ba2d-4b56-b70f-f5b1c8924e35.gif (from https://clothoff.net/blog/ai-clothes-remover-free)
+18:03:36	Error: 	"Unauthorized" (401) at link https://eu2.contabostorage.com/cb821e0189ae471986c43eaaed7cfb04:test3/4bb3928f-0fe3-4ae6-adf9-532586066128.png (from https://clothoff.net/blog/ai-clothes-remover-free)
+18:03:36	Error: 	"Unauthorized" (401) at link https://eu2.contabostorage.com/cb821e0189ae471986c43eaaed7cfb04:test3/f1799f56-dae0-48b8-b846-457fdf16146f.gif (from https://clothoff.net/blog/ai-clothes-remover-free)
+18:03:36	Error: 	"Unauthorized" (401) at link https://clothoff.net/_next/image?url=https%3A%2F%2Feu2.contabostorage.com%2Fcb821e0189ae471986c43eaaed7cfb04%3Atest3%2Fcdf121e7-2ffa-4144-bcfe-bea6142bae0f.png&w=1920&q=75 (from https://clothoff.net/blog/ai-clothes-remover-free)
+18:03:36	Error: 	"Unauthorized" (401) at link https://clothoff.net/_next/image?url=https%3A%2F%2Feu2.contabostorage.com%2Fcb821e0189ae471986c43eaaed7cfb04%3Atest3%2Fcdf121e7-2ffa-4144-bcfe-bea6142bae0f.png&w=3840&q=75 (from https://clothoff.net/blog/ai-clothes-remover-free)
+18:03:36	Error: 	"Unauthorized" (401) at link https://clothoff.net/_next/image?url=https%3A%2F%2Feu2.contabostorage.com%2Fcb821e0189ae471986c43eaaed7cfb04%3Atest3%2Fd4d55e17-ba2d-4b56-b70f-f5b1c8924e35.gif&w=576&q=75 (from https://clothoff.net/blog/ai-clothes-remover-free)
+18:03:36	Error: 	"Unauthorized" (401) at link https://clothoff.net/_next/image?url=https%3A%2F%2Feu2.contabostorage.com%2Fcb821e0189ae471986c43eaaed7cfb04%3Atest3%2Fd4d55e17-ba2d-4b56-b70f-f5b1c8924e35.gif&w=1080&q=75 (from https://clothoff.net/blog/ai-clothes-remover-free)
+18:03:36	Error: 	"Unauthorized" (401) at link https://clothoff.net/_next/image?url=https%3A%2F%2Feu2.contabostorage.com%2Fcb821e0189ae471986c43eaaed7cfb04%3Atest3%2F4bb3928f-0fe3-4ae6-adf9-532586066128.png&w=1920&q=75 (from https://clothoff.net/blog/ai-clothes-remover-free)
+18:03:36	Error: 	"Unauthorized" (401) at link https://clothoff.net/_next/image?url=https%3A%2F%2Feu2.contabostorage.com%2Fcb821e0189ae471986c43eaaed7cfb04%3Atest3%2F4bb3928f-0fe3-4ae6-adf9-532586066128.png&w=3840&q=75 (from https://clothoff.net/blog/ai-clothes-remover-free)
+18:03:36	Error: 	"Unauthorized" (401) at link https://clothoff.net/_next/image?url=https%3A%2F%2Feu2.contabostorage.com%2Fcb821e0189ae471986c43eaaed7cfb04%3Atest3%2Ff1799f56-dae0-48b8-b846-457fdf16146f.gif&w=576&q=75 (from https://clothoff.net/blog/ai-clothes-remover-free)
+18:03:36	Error: 	"Unauthorized" (401) at link https://clothoff.net/_next/image?url=https%3A%2F%2Feu2.contabostorage.com%2Fcb821e0189ae471986c43eaaed7cfb04%3Atest3%2Ff1799f56-dae0-48b8-b846-457fdf16146f.gif&w=1080&q=75 (from https://clothoff.net/blog/ai-clothes-remover-free)
+18:03:36	Error: 	"Not Found" (404) at link https://minijkto.com/static/blog/HVn-k3YCbuTWDzuF50iucQ.jpg (from https://clothoff.net/blog/7-best-deepnude-ai-tools-to-undress-anyone-in-2024)
+18:03:36	Error: 	"Not Found" (404) at link https://minijkto.com/static/blog/1ovy2JApm6kDoavKAv3gCw.jpg (from https://clothoff.net/blog/7-best-deepnude-ai-tools-to-undress-anyone-in-2024)
+18:03:36	Error: 	"Not Found" (404) at link https://clothoff.net/_next/image?url=https%3A%2F%2Fminijkto.com%2Fstatic%2Fblog%2FHVn-k3YCbuTWDzuF50iucQ.jpg&w=1080&q=75 (from https://clothoff.net/blog/7-best-deepnude-ai-tools-to-undress-anyone-in-2024)
+18:03:36	Error: 	"Not Found" (404) at link https://clothoff.net/_next/image?url=https%3A%2F%2Fminijkto.com%2Fstatic%2Fblog%2FHVn-k3YCbuTWDzuF50iucQ.jpg&w=2048&q=75 (from https://clothoff.net/blog/7-best-deepnude-ai-tools-to-undress-anyone-in-2024)
+18:03:36	Error: 	"Not Found" (404) at link https://clothoff.net/_next/image?url=https%3A%2F%2Fminijkto.com%2Fstatic%2Fblog%2F1ovy2JApm6kDoavKAv3gCw.jpg&w=2048&q=75 (from https://clothoff.net/blog/7-best-deepnude-ai-tools-to-undress-anyone-in-2024)
+18:03:36	Error: 	"Not Found" (404) at link https://clothoff.net/_next/image?url=https%3A%2F%2Fminijkto.com%2Fstatic%2Fblog%2F1ovy2JApm6kDoavKAv3gCw.jpg&w=3840&q=75 (from https://clothoff.net/blog/7-best-deepnude-ai-tools-to-undress-anyone-in-2024)
+18:03:36	Error: 	"Not Found" (404) at link https://clothoff.net/_next/image?url=https%3A%2F%2Fminijkto.com%2Fstatic%2Fblog%2FreUnBYr5Zrls7ZawLKeLfQ.jpg&w=2048&q=75 (from https://clothoff.net/blog/7-best-deepnude-ai-tools-to-undress-anyone-in-2024)
+18:03:36	Error: 	"Not Found" (404) at link https://clothoff.net/_next/image?url=https%3A%2F%2Fminijkto.com%2Fstatic%2Fblog%2FreUnBYr5Zrls7ZawLKeLfQ.jpg&w=3840&q=75 (from https://clothoff.net/blog/7-best-deepnude-ai-tools-to-undress-anyone-in-2024)
+18:03:36	Error: 	"Not Found" (404) at link https://minijkto.com/static/blog/bOxxFvAHLAF-qntatoIDvw.png (from https://clothoff.net/blog/how-to-use-clothoff-for-free-coins)
+18:03:37	Error: 	"Not Found" (404) at link https://clothoff.net/_next/image?url=https%3A%2F%2Fminijkto.com%2Fstatic%2Fblog%2FbOxxFvAHLAF-qntatoIDvw.png&w=1920&q=75 (from https://clothoff.net/blog/how-to-use-clothoff-for-free-coins)
+18:03:37	Error: 	"Not Found" (404) at link https://clothoff.net/_next/image?url=https%3A%2F%2Fminijkto.com%2Fstatic%2Fblog%2FbOxxFvAHLAF-qntatoIDvw.png&w=3840&q=75 (from https://clothoff.net/blog/how-to-use-clothoff-for-free-coins)
+
+HTTrack Website Copier/3.52-0 mirror complete in 26 minutes 2 seconds : 3783 links scanned, 3707 files written (801834694 bytes overall) [322828159 bytes received at 206676 bytes/sec], 653300827 bytes transferred using HTTP compression in 755 files, ratio 25%, 86.6 requests per connection
+(72 errors, 8 warnings, 0 messages)
